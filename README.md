@@ -1,13 +1,13 @@
-# Hi, I'm Mahi 👋🏽 👩🏻‍💻
+# Hi, I'm Mahi 👋🏻 👩🏻‍💻
 
 ![Mahi Kandari](github_banner.png)
 
-I'm a Computer Science and Engineering student interested in building AI-powered products and designing intuitive user experiences. I work with React, Node.js, Python, FastAPI and PostgreSQL, combining full-stack development, AI workflows and product design. I enjoy taking ideas from initial designs to deployed applications — picking up a few wins along the way at hackathons and design competitions — and I'm currently building and sharing my work in public.
+I'm a Computer Science and Engineering student interested in building AI-powered products and designing intuitive user experiences. I work with React, Node.js, Python, FastAPI and PostgreSQL, combining full-stack development, AI workflows and product design. I enjoy taking ideas from initial designs to deployed applications, picking up a few wins along the way at hackathons and design competitions and I'm currently building and sharing my work in public.
 
 > 🟢 Open to opportunities
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahi-kandari05/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mahikandari.ntl@gmail.com)
-
+---
 ## 💻 Tech Stack
 
 **Frontend** ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
